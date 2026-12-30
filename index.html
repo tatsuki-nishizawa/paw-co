@@ -2,329 +2,104 @@
 <html lang="ja">
     <head>
         <meta charset="UTF-8">
-        <meta name="viewport" content="width=device-width,initial-scale=1.0">
-        <title>PAW&CO.</title>
-        <link rel="icon" href="favicon1.png">
-        <link href="https:fonts.googleapis.com/css2>?family=Quicksand:wght@500;700family=Zen+Maru+Gothic:wght@500;700&display=swap" rel="stylesheet">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>西澤樹のポートフォリオ</title>
         <style>
             body {
+                font-family: sans-serif;
+                background: #f7f5f2;
+                color: #333;
                 margin: 0;
-                background-color: #fffaf2;
-                color: #4a4038;
-                font-family: "Zen Maru Gothic", sans-serif;
                 text-align: center;
             }
             h1 {
-                color: #7d9d76;
-                letter-spacing: 0.1em;
+                margin-top: 80px;
+                font-size: 36px;
+                letter-spacing: 4px;
             }
             .catch {
-                color: #e08a4c;
-                font-weight: bold;
-            }
-            .hero {
-                width: 90%;
-                max-width: 900px;
-                border-radius: 24px;
-                margin-top: 24px;
-            }
-            h2 {
-                color: #7d9d76;
-                letter-spacing: 0.1em;
-                margin-top: 48px;
-            }
-            .menu-list {
-                list-style: none;
-                padding: 0;
-                max-width: 600px;
-                margin: 0 auto;
-            }
-            .menu-list li {
-                display: flex;
-                justify-content: space-between;
-                background-color: #ffffff;
-                border-radius: 16px;
-                padding: 16px 24px;
-                margin-bottom: 12px;
-                box-shadow: 0 2px 8px rgb(0, 0, 0, 0.15);
-            }
-            .shop-info {
-                margin: 0 auto;
-                background-color: #ffffff;
-                border-radius: 16px;
-                border-collapse: collapse;
-                box-shadow: 0 2px 8px rgb(0, 0, 0, 0.15);
-            }
-            .shop-info th,
-            .shop-info td {
-                padding: 12px 24px;
-                text-align: left;
-            }
-            .shop-info th {
-                color: #7d9d76;
-            }
-            footer {
-                background-color: #7d9d76;
-                color: #ffffff;
-                padding: 24px;
-                margin-top: 64px;
-            }
-            html {
-                scroll-behavior: smooth;
-            }
-            nav {
-                padding: 16px;
-            }
-            nav a {
-                color: #7d9d76;
-                text-decoration: none;
-                margin: 0 16px;
-                font-weight: bold;
-            }
-            .reserve-btn {
-                display: inline-block;
-                background-color: #e08a4c;
-                color: #ffffff;
-                text-decoration: none;
-                font-weight: bold;
-                padding: 16px 48px;
-                border-radius: 999px;
-                margin-top: 24px;
-            }
-            .reserve-btn:hover {
-                opacity: 0.8;
-            }
-            h1,h2,nav a {
-                font-family: "Quicksand" , sans-serif;
-            }
-            .news-list {
-                width: 90%;
-                max-width: 700px;
-                margin: 0 auto;
-            }
-            .news-item {
-                background: #ffffff;
-                border-radius: 16px;
-                padding: 16px 24px;
-                margin-bottom: 12px;
-                display: flex;
-                gap: 24px;
-                align-items: center;
-                text-align: left;
-            }
-            .news-date {
-                color: #e08a4c;
-                font-weight: bold;
-                margin: 0;
-            }
-            .news-item {
-                margin: 0;
-            }
-            .access-box {
-                background: #ffffff;
-                border-radius: 16px;
-                padding: 24px;
-                width: 90%;
-                max-width: 700px;
-                margin: 0 auto 40px;
+                color: #888;
+                letter-spacing: 2px;
             }
             section {
-                opacity: 0;
-                transform: translateY(24px);
-                transition: opacity 0.8s, transform 0.8s;
+                max-width: 700px;
+                margin: 80px auto;
+                padding: 0 20px;
+                line-height: 2;
             }
-            section.show {
-                opacity: 1;
-                transform: translateY(0);
+            h2 {
+                font-size: 24px;
+                letter-spacing: 4px;
             }
-            .reserve-form {
-                background: #ffffff;
+            .work-list {
+                display: flex;
+                gap: 20px;
+                justify-content: center;
+            }
+            .work {
+                background: white;
                 border-radius: 16px;
-                padding: 32px;
-                width: 90%;
-                max-width: 500px;
-                margin: 0 auto 40px;
-                text-align: left;
+                padding: 24px;
+                width: 200px;
             }
-            .reserve-form label {
-                display: block;
-                margin-bottom: 20px;
-                font-weight: bold;
-                color: #7d9d76;
+            .work-catch {
+                color: #888;
+                font-size: 14px;
             }
-            .reserve-form input,
-            .reserve-form select,
-            .reserve-form textarea {
-                display: block;
+            .work a {
+                color: #333;
+            }
+            .work img {
                 width: 100%;
-                padding: 12px;
-                margin-top: 8px;
-                border: 1px solid #ddd;
-                border-radius: 8px;
-                font-size: 16px;
-                box-sizing: border-box;
+                border-radius: 12px;
             }
-            .submit-btn {
-                background-color: #e08a4c;
-                color: #ffffff;
-                border: none;
-                padding: 16px 48px;
-                border-radius: 999px;
-                font-size: 16px;
-                font-weight: bold;
-                cursor: pointer;
-                display: block;
-                margin: 0 auto;
-            }
-            .submit-btn:hover {
-                opacity: 0.8;
-            }
-            @media (max-width:600px) {
-                h1 {
-                    font-size: 32px;
-                }
-                nav a {
-                    margin: 0 8px;
-                    font-size: 14px;
-                }
-                section {
-                    padding: 0 20px;
-                }
+            footer {
+                margin-top: 80px;
+                padding: 24px;
+                color: #888;
+                font-size: 14px;
             }
         </style>
     </head>
     <body>
-        <nav>
-            <a href="#concept">CONCEPT</a>
-            <a href="#menu">MENU</a>
-            <a href="#news">NEWS</a>
-            <a href="#shop-info">SHOP INFO</a>
-            <a href="#access">ACCESS</a>
-            <a href="#reserve">RESERVE</a>
-        </nav>
-        <h1>PAW&CO.</h1>
-        <p class="catch"> 大切な家族に、優しい時間を。</p>
-        <img class="hero" src="Paw-hero.jpg" alt="トリミング後のわんちゃん">
-        <p><a class="reserve-btn" href="#reserve"> ご予約はこちら </a></p>
-
-        <section>
-        <h2 id="concept">CONCEPT</h2>
-        <p>安心して預けられること、そして、いつもよりちょっと特別なおもてなしを。<br>PAW&CO.は、大切な家族のための場所です。</p>
-        </section> 
-
-        <section>
-        <h2 id="menu">MENU</h2>
-        <ul class="menu-list">
-            <li><span>シャンプーコース</span><span>￥4500</span></li>
-            <li><span>カットコース</span><span>￥7000</span></li>
-            <li><span>爪切り</span><span>￥1000</span></li>
-            <li><span>耳掃除</span><span>￥1000</span></li>
-            <li><span>歯磨き</span><span>￥1000</span></li>
-            <li><span>肛門腺絞り</span><span>￥1000</span></li>
-            <li><span>足裏カット</span><span>￥800</span></li>
-            <li><span>ハーブパック</span><span>￥2500</span></li>
-            <li><span>炭酸スパ</span><span>￥2000</span></li>
-            <li><span>一時預かり</span><span>￥2000~</span></li>
-            <li><span>送迎</span><span>￥1000~</span></li>
-        </ul>
+        <h1>西澤樹</h1>
+        <p class="catch"> HTML/CSS/JavaScriptでWebサイト制作</p>
+        <section class="about">
+            <h2>ABOUT</h2>
+            <p>カフェ店長としてはたらきながら、HTML/CSS/JavaScriptでWeb制作を学んでおります。<br>お店の雰囲気が伝わること、来てくれる人が迷わず情報を見つけられることを大事に、<br>
+                デザインから自分で考えて制作しています。</p>
         </section>
 
-        <section id="news">
-            <h2>NEWS</h2>
-            <div class="news-list">
-                <div class="news-item">
-                    <p class="news-date">2026.12.01</p>
-                    <p>年末年始の営業について</p>
-                </div>
-                <div class="news-item">
-                    <p class="news-date">2026.11.15</p>
-                    <p>ハーブパックはじめました</p>
-                </div>
-                <div class="news-item">
-                    <p class="news-date">2026.10.01</p>
-                    <p>PAW&CO.オープンしました。</p>
-                </div>
+        <section class="works">
+            <h2>WORKS</h2>
+            <div class="work-list">
+            <div class="work">
+                <img src="https://tatsuki-nishizawa.github.io/vinyl-cafe/record.jpg" alt="VINYL CAFE">
+            <h3>VINYL CAFE</h3>
+            <p class="work-catch">暖炉の火とレコードの音と。</p>
+            <p>木と暖炉、レコードのある落ち着いたカフェをイメージして、デザインから制作しました。暗めの配色と余白で、店内の雰囲気が伝わる見せ方を目指しています。</p>
+            <a href="https://tatsuki-nishizawa.github.io/vinyl-cafe/"target="_blank">サイトを見る</a>    
+            </div> 
+            
+            <div class="work">
+                <img src="https://tatsuki-nishizawa.github.io/paw-co/Paw-hero.jpg" alt="PAW & CO.">
+                <h3>PAW&Co.</h3>
+                <p class="work-catch">大切な家族に、優しい時間を。</p>
+                <p>明るく優しいペットサロンのサイトです。飼い主さんが安心してから預けられるよう、メニュー・料金・予約フォームまで一通り入れて、迷わず使える形にしました。</p>
+                <a href="https://tatsuki-nishizawa.github.io/paw-co/"target="_blank">サイトを見る</a>
             </div>
-        </section> 
 
-        <section>
-        <h2 id="shop-info">SHOP INFO</h2>
-        <table class="shop-info">
-            <tr><th>住所</th><td>東京都渋谷区代官山町1－2－3</td></tr>
-            <tr><th>営業時間</th><td>10:00~19:00</td></tr>
-            <tr><th>定休日</th><td>水曜日</td></tr>
-            <tr><th>電話</th><td>03-0000-0000</td></tr>
-        </table>
-        </section>
-
-        <section id="access">
-            <h2>ACCESS</h2>
-            <div class="access-box">
-                <p>東急東横線「代官山駅」正面入り口から徒歩5分</p>
-                <p>東京都渋谷区代官山町1－2－3</p>
-                <p>お車でお越しの際は、近隣のコインパーキングをご利用ください</p>
+            <div class="work">
+                <img src="https://tatsuki-nishizawa.github.io/Lumiere/Lumiere_hero.jpg" alt="Lumiere">
+                <h3>Lumiere</h3>
+                <p class="work-catch">あなたらしい美しさを、日常に。</p>
+                <p>白を基調にした上品でシンプルな美容室のサイトです。写真を背景に店名とキャッチを重ね、料金表・スタッフ紹介・予約フォームまで、実務でよくある部品を一通り入れました。</p>
+                <a href="https://tatsuki-nishizawa.github.io/Lumiere/"target="_blank">サイトを見る</a>
+            </div>
             </div>
         </section>
-
-        <section id="reserve">
-            <h2>RESERVE</h2>
-            <form class="reserve-form">
-                <label>お名前
-                    <input type="text" id="name" placeholder="山田　権三郎">
-                </label>
-                <label>わんちゃん・ねこちゃんのお名前
-                    <input type="text" id="dog-name" aria-placeholder="ねる">
-                </label>
-                <label>ご希望メニュー
-                    <select id="menu-select">
-                        <option>シャンプーコース</option>
-                        <option>カットコース</option>
-                        <option>爪切り</option>
-                        <option>耳掃除</option>
-                        <option>歯磨き</option>
-                        <option>肛門腺絞り</option>
-                        <option>足裏カット</option>
-                        <option>ハーブパック</option>
-                        <option>炭酸スパ</option>
-                        <option>一時預かり</option>
-                        <option>送迎</option>
-                    </select>
-                </label>
-                <label>ご希望日
-                    <input type="date" id="date">
-                </label>
-                <label>ご要望・伝えたいこと
-                    <textarea id="message" rows="4"placeholder="気になことがあれば、こちらにお書きください"></textarea>
-                </label>
-                <button type="submit" class="submit-btn">予約する</button>
-            </form>
-        </section>
-
-        <footer>
-            <p>©2026 PAW&CO.</p>
-        </footer>
-        <script>
-            const sections = document.querySelectorAll('section');
-            const observer = new IntersectionObserver((entries) => {
-                entries.forEach((entry) => {
-                    if (entry.isIntersecting) {
-                        entry.target.classList.add('show');
-                }
-                });
-            });
-            sections.forEach((section)=> {
-                observer.observe(section);
-            });
-            const form = document.querySelector('.reserve-form');
-            form.addEventListener('submit', (event) => {
-                event.preventDefault();
-                const name = document.getElementById('name').value;
-                const dogName = document.getElementById('dog-name').value;
-                const menu = document.getElementById('menu-select').value;
-                const message = document.getElementById('message').value;
-                const date = document.getElementById('date').value;
-                alert(name + '様、' + dogName + 'ちゃんの'　+ menu + 'を'　+ date + 'で受け付けました！'+ 'ご要望：' + message);
-            });
-        </script>
+    <footer>
+        <p>©　2026　西澤樹</p>
+    </footer>
     </body>
 </html>
